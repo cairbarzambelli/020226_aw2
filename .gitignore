@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Ambientes
+.venv/
+venv/
+
+# Config sensível
+.env
+*.env
+
+# Logs/saídas
+logs/
+saida/
+*.log
+
+# Banco/estado (se forem gerados)
+db/*.db
+db/*.sqlite
+state/
+*.json
+
+# Editor
+.vscode/
