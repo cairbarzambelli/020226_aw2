@@ -1,0 +1,24 @@
+
+{
+    "symbol": "BNBUSDT",
+    "direcao":   "",
+    "margem":       30,
+    "alavancagem":  20,
+    "roy_lucro":    5,
+    "pvl":          45,
+    "resgate":      1,
+    "ciclo":        2,
+    "modo":         "reaplicar",
+
+    "customizacao_rde": {
+    "rei": 1,
+    "rainha": 1,
+    "principe": 1,
+    "regente": 1,
+    "escudeiro": 1
+}
+
+
+
+
+}

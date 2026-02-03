@@ -1,0 +1,10 @@
+{
+    "symbol": "TURBOUSDT",
+    "margem":       5,
+    "alavancagem":  10,
+    "roy_lucro":    15,
+    "pvl":          25,
+    "resgate":      0.25,
+    "modo":         "REAL"
+
+}

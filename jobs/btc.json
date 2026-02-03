@@ -1,0 +1,10 @@
+{
+    "symbol": "BTCUSDT",
+    "margem":       10,
+    "alavancagem":  20,
+    "roy_lucro":    5,
+    "pvl":          25,
+    "resgate":      0.25,
+    "modo":         "REAL"
+
+}

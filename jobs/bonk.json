@@ -1,0 +1,11 @@
+
+{
+    "symbol":    "1000BONKUSDT",
+    "margem":       5,
+    "alavancagem":  20,
+    "roy_lucro":    5,
+    "pvl":          25,
+    "resgate":      0.25,
+    "modo":         "REAL"
+
+}
