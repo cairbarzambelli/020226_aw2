@@ -1,0 +1,12 @@
+# Normalize line endings
+* text=auto
+
+# Scripts Windows
+*.cmd text eol=crlf
+*.bat text eol=crlf
+
+# Python
+*.py  text eol=lf
+
+# JSON
+*.json text eol=lf
