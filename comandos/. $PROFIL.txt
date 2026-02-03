@@ -1,8 +1,0 @@
-function pp    { Set-Location "C:\python-projetos" }
-function aw2   { Set-Location "C:\python-projetos\020226_aw2" }
-function core  { Set-Location "C:\python-projetos\020226_aw2\core" }
-function jobs  { Set-Location "C:\python-projetos\020226_aw2\jobs" }
-function logs  { Set-Location "C:\python-projetos\020226_aw2\logs" }
-function db    { Set-Location "C:\python-projetos\020226_aw2\db" }
-function aw2code { Set-Location "C:\python-projetos\020226_aw2"; code . }
-

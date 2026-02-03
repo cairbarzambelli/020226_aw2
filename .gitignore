@@ -24,3 +24,6 @@ state/
 
 # Editor
 .vscode/
+
+# junk/notes accidentally created
+comandos/*.txt
